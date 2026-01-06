@@ -1,0 +1,9 @@
+Action trigger by browser or user is called events 
+in react allt the type  of  event is  browser events.
+In react all the type of browser events is synthetic events for better performance and consistency.
+for one browser event one wrapper object is there that object is synthetic based event.
+
+changes in react 
+1. EVENT TYPE SHOULD BE CAMAL CASE -- ONEcLICK
+2. EVENT HANDLER FUNCTION SHOULD BE PASSED OIT CALLED
+3. FOR CAPTURING WE Have SEPERATE Event Type --- onClickCapturing.onInputCapture
