@@ -1,0 +1,27 @@
+hooks are function which is used to add extra features to function based component.
+
+common hooks in react :
+UseState, iseRef, useEffect, useLayoutEffect, useInsertion, onEffect, useContext, useReducer, useMemo, Usecallback, useNavigation 
+
+State: 
+       It is data it belongs to component. it will change over the time whenever it change it will re-render the component.
+re-render means re-called the component with update state value.
+
+we can create state in two ways 
+
+class based component 
+  it own state, here state is an object. we can access state by using this.state
+to update state we need to use this.setState function.
+ in class based component state must be an object.
+
+function based component 
+    it not own state.   create state we need to use one hook  called useState.
+      useStatenis the function it will accept one argument that is currentn state value here state can be any data type.
+     usestate will return one array. that have two elements firts one is current state amd another one is setStTE Function 
+
+key characteristics of states 
+
+1.it is mutable 
+2.state should be updated through set state only 
+3.setstate should be called inside dom events or life cycle method
+4.usjestate shou;ld be called top oof the component. it should not be inside any blocks or loops
